@@ -1,16 +1,43 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**venuja-ideazone/venuja-ideazone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```
+██╗   ██╗███████╗███╗   ██╗██╗   ██╗     ██╗ █████╗ 
+██║   ██║██╔════╝████╗  ██║██║   ██║     ██║██╔══██╗
+██║   ██║█████╗  ██╔██╗ ██║██║   ██║     ██║███████║
+╚██╗ ██╔╝██╔══╝  ██║╚██╗██║██║   ██║██   ██║██╔══██║
+ ╚████╔╝ ███████╗██║ ╚████║╚██████╔╝╚█████╔╝██║  ██║
+  ╚═══╝  ╚══════╝╚═╝  ╚═══╝ ╚═════╝  ╚════╝ ╚═╝  ╚═╝
+```
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```bash
+$ whoami
+> venuja_ranasinghe
+
+$ cat about.txt
+> CS undergraduate | Software Engineer | ML Explorer
+> Turning coffee and curiosity into working products.
+
+$ ls skills/
+> software_dev/   machine_learning/   devOps/   mlOps/
+
+$ git log --oneline
+> always learning, always building
+> pushing to main (and sometimes breaking it)
+> debugging at 2am (again)
+```
+
+---
+
+<div align="center">
+
+### CONNECT
+
+[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00FF9C)](https://github.com/venujaranasinghe)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00FF9C)](add-your-linkedin-here)
+
+</div>
+
+---
